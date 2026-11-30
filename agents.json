@@ -1,7 +1,7 @@
 {
   "source": "Vreeland Real Estate agent roster (OpChamp staff, public fields only)",
-  "updatedAt": "2026-11-19T13:20:41.990Z",
-  "count": 48,
+  "updatedAt": "2026-11-30T18:20:54.329Z",
+  "count": 49,
   "agents": [
     {
       "slug": "alex-mitkovski",
@@ -135,6 +135,20 @@
       "headshotUrl": "https://drive.google.com/thumbnail?id=1q4NKq9zt6IojlrKC5uDpGOZVOkTkvJWo&sz=w600",
       "bio": [],
       "carriedOver": true,
+      "legacySlugs": []
+    },
+    {
+      "slug": "emilio-lopez",
+      "fullName": "Emilio Lopez",
+      "title": "Realtor",
+      "market": "Tampa",
+      "teamLead": "",
+      "email": "emiliol@vreelandre.com",
+      "phone": "(813) 592-6198",
+      "licenseNumber": "",
+      "headshotUrl": "https://drive.google.com/thumbnail?id=1fWaUlReUeBcIe0-AFlgfqLAhiqdJ2umB&sz=w600",
+      "bio": [],
+      "carriedOver": false,
       "legacySlugs": []
     },
     {
