@@ -1,7 +1,7 @@
 {
   "source": "Vreeland Real Estate agent roster (OpChamp staff, public fields only)",
-  "updatedAt": "2026-11-30T18:20:54.329Z",
-  "count": 49,
+  "updatedAt": "2026-11-30T22:20:47.050Z",
+  "count": 50,
   "agents": [
     {
       "slug": "alex-mitkovski",
@@ -147,6 +147,20 @@
       "phone": "(813) 592-6198",
       "licenseNumber": "",
       "headshotUrl": "https://drive.google.com/thumbnail?id=1fWaUlReUeBcIe0-AFlgfqLAhiqdJ2umB&sz=w600",
+      "bio": [],
+      "carriedOver": false,
+      "legacySlugs": []
+    },
+    {
+      "slug": "erik-alvarez",
+      "fullName": "Erik Alvarez",
+      "title": "Realtor",
+      "market": "Miami",
+      "teamLead": "",
+      "email": "erika@vreelandre.com",
+      "phone": "(786) 613-4660",
+      "licenseNumber": "",
+      "headshotUrl": "https://drive.google.com/thumbnail?id=1o_t3w2VXM0I35Bmc8E3alP2u5LKIYV8h&sz=w600",
       "bio": [],
       "carriedOver": false,
       "legacySlugs": []
