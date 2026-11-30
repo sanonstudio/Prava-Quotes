@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T23:40:47.069Z",
+  "updatedAt": "2026-11-30T23:10:47.741Z",
   "sourceUpdated": "November 23, 2026",
   "count": 45,
   "listings": [
@@ -418,10 +418,10 @@
       "priceDisplay": "$280,000",
       "onMls": true,
       "zillowUrl": "https://www.zillow.com/homes/2500-Parkview-Dr-616-Hallandale-Beach-FL-33009_rb/",
-      "photo": "",
-      "beds": "",
-      "baths": "",
-      "sqft": ""
+      "photo": "https://photos.zillowstatic.com/fp/ed8be2e414e1238d441b8055415420c3-cc_ft_1536.jpg",
+      "beds": "2",
+      "baths": "2",
+      "sqft": "1280"
     },
     {
       "id": "5270-sw-90th-way-cooper-city-fl-33328",
