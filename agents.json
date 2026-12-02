@@ -1,7 +1,7 @@
 {
   "source": "Vreeland Real Estate agent roster (OpChamp staff, public fields only)",
-  "updatedAt": "2026-12-02T20:21:37.757Z",
-  "count": 51,
+  "updatedAt": "2026-12-02T21:20:49.763Z",
+  "count": 52,
   "agents": [
     {
       "slug": "alex-mitkovski",
@@ -27,6 +27,20 @@
       "phone": "(754) 285-4796",
       "licenseNumber": "",
       "headshotUrl": "https://drive.google.com/thumbnail?id=1u_8y3qHAyqKptBw0Mb0kq5a-OGIPnL_o&sz=w600",
+      "bio": [],
+      "carriedOver": false,
+      "legacySlugs": []
+    },
+    {
+      "slug": "anton-brill",
+      "fullName": "Anton Brill",
+      "title": "Realtor",
+      "market": "Broward",
+      "teamLead": "",
+      "email": "antonb@vreelandre.com",
+      "phone": "(954) 835-4908",
+      "licenseNumber": "",
+      "headshotUrl": "https://drive.google.com/thumbnail?id=1hEw_nQBAQy0dha7lCxrOvxgHO7A2tj12&sz=w600",
       "bio": [],
       "carriedOver": false,
       "legacySlugs": []
