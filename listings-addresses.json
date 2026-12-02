@@ -1,7 +1,7 @@
 {
   "source": "Vreeland Real Estate company listings (OpChamp sync, from the listing tracker)",
-  "updatedAt": "2026-12-01T17:40:48.702Z",
-  "count": 44,
+  "updatedAt": "2026-12-02T20:55:48.174Z",
+  "count": 43,
   "listings": [
     {
       "id": "2919-royal-tuscan-lane-valrico-fl-33594",
@@ -316,15 +316,6 @@
       "state": "FL",
       "zip": "33180",
       "agent": "Flynn Nolan",
-      "region": "South Florida"
-    },
-    {
-      "id": "1806-sw-23rd-st-o-fort-lauderdale-fl-33315",
-      "address": "1806 SW 23rd St O",
-      "city": "Fort Lauderdale",
-      "state": "FL",
-      "zip": "33315",
-      "agent": "Jacqueline Wellington",
       "region": "South Florida"
     },
     {
