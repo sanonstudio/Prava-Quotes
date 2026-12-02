@@ -1,7 +1,7 @@
 {
   "source": "14 Days to Close loan advisor roster (OpChamp staff, public fields only)",
-  "updatedAt": "2026-12-02T19:20:37.943Z",
-  "count": 13,
+  "updatedAt": "2026-12-02T20:22:06.851Z",
+  "count": 12,
   "officers": [
     {
       "slug": "alberto-morales-jr",
@@ -35,17 +35,6 @@
       "phone": "(813) 437-5169",
       "licenseNumber": "NMLS #1297517",
       "headshotUrl": "https://drive.google.com/thumbnail?id=1tGts2bVPMpS86OhnWQtscES2AWzrHjDH&sz=w600"
-    },
-    {
-      "slug": "claire-kennedy",
-      "fullName": "Claire Kennedy",
-      "title": "Loan Advisor",
-      "market": "Headquarters- 14DTC/PRMG",
-      "teamLead": "Trevor Smith",
-      "email": "clairek@14daystoclose.com",
-      "phone": "(813) 296-6263",
-      "licenseNumber": "",
-      "headshotUrl": ""
     },
     {
       "slug": "gregory-giesecke",
