@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-02T20:55:48.035Z",
+  "updatedAt": "2026-12-02T21:25:46.044Z",
   "sourceUpdated": "December 2, 2026",
-  "count": 43,
+  "count": 44,
   "listings": [
     {
       "id": "2919-royal-tuscan-lane-valrico-fl-33594",
@@ -527,6 +527,21 @@
       "beds": "1",
       "baths": "2",
       "sqft": "800"
+    },
+    {
+      "id": "1806-sw-23rd-st-o-fort-lauderdale-fl-33315",
+      "address": "1806 SW 23rd St O",
+      "city": "Fort Lauderdale, FL 33315",
+      "market": "South Florida",
+      "agent": "Jacqueline Wellington",
+      "price": 525000,
+      "priceDisplay": "$525,000",
+      "onMls": true,
+      "zillowUrl": "https://www.zillow.com/homes/1806-SW-23rd-St-O-Fort-Lauderdale-FL-33315_rb/",
+      "photo": "https://photos.zillowstatic.com/fp/e20f6c8a9afda0c9daf1bc9c1bc6563a-cc_ft_1536.jpg",
+      "beds": "3",
+      "baths": "3",
+      "sqft": "2,739"
     },
     {
       "id": "2025-oysterwood-lane-riviera-beach-fl-33410",
