@@ -1,7 +1,7 @@
 {
   "source": "Vreeland Real Estate agent roster (OpChamp staff, public fields only)",
-  "updatedAt": "2026-11-30T22:20:47.050Z",
-  "count": 50,
+  "updatedAt": "2026-12-02T20:21:37.757Z",
+  "count": 51,
   "agents": [
     {
       "slug": "alex-mitkovski",
@@ -157,7 +157,7 @@
       "title": "Realtor",
       "market": "Miami",
       "teamLead": "",
-      "email": "erika@vreelandre.com",
+      "email": "erik@vreelandre.com",
       "phone": "(786) 613-4660",
       "licenseNumber": "",
       "headshotUrl": "https://drive.google.com/thumbnail?id=1o_t3w2VXM0I35Bmc8E3alP2u5LKIYV8h&sz=w600",
@@ -677,6 +677,20 @@
       "phone": "(728) 210-0395",
       "licenseNumber": "",
       "headshotUrl": "https://drive.google.com/thumbnail?id=12B3KtpWmX-kOz0YXuY9w-UXGPRC6lSwI&sz=w600",
+      "bio": [],
+      "carriedOver": false,
+      "legacySlugs": []
+    },
+    {
+      "slug": "shayne-smith",
+      "fullName": "Shayne Smith",
+      "title": "Realtor",
+      "market": "Palm Beach",
+      "teamLead": "",
+      "email": "shaynes@vreelandre.com",
+      "phone": "(561) 944-7229",
+      "licenseNumber": "",
+      "headshotUrl": "https://drive.google.com/thumbnail?id=1EIzGbwy18XkvVjsexzmVDa7t3sDNMIE-&sz=w600",
       "bio": [],
       "carriedOver": false,
       "legacySlugs": []
