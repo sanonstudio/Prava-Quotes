@@ -1,6 +1,6 @@
 {
   "source": "Vreeland Real Estate agent roster (OpChamp staff, public fields only)",
-  "updatedAt": "2026-12-02T21:20:49.763Z",
+  "updatedAt": "2026-12-03T18:20:36.309Z",
   "count": 52,
   "agents": [
     {
@@ -22,7 +22,7 @@
       "fullName": "Ana Maria Ruiz",
       "title": "Realtor",
       "market": "Broward",
-      "teamLead": "",
+      "teamLead": "Jordan Vreeland",
       "email": "anar@vreelandre.com",
       "phone": "(754) 285-4796",
       "licenseNumber": "",
