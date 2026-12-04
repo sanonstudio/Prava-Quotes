@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-02T21:25:46.044Z",
-  "sourceUpdated": "December 2, 2026",
-  "count": 44,
+  "updatedAt": "2026-12-04T15:25:45.990Z",
+  "sourceUpdated": "December 4, 2026",
+  "count": 42,
   "listings": [
     {
       "id": "2919-royal-tuscan-lane-valrico-fl-33594",
@@ -409,37 +409,7 @@
       "sqft": "1280"
     },
     {
-      "id": "2500-parkview-dr-616-hallandale-beach-fl-33009",
-      "address": "2500 Parkview Dr #616",
-      "city": "Hallandale Beach, FL 33009",
-      "market": "South Florida",
-      "agent": "Alex Mitkovski",
-      "price": 280000,
-      "priceDisplay": "$280,000",
-      "onMls": true,
-      "zillowUrl": "https://www.zillow.com/homes/2500-Parkview-Dr-616-Hallandale-Beach-FL-33009_rb/",
-      "photo": "https://photos.zillowstatic.com/fp/ed8be2e414e1238d441b8055415420c3-cc_ft_1536.jpg",
-      "beds": "2",
-      "baths": "2",
-      "sqft": "1280"
-    },
-    {
       "id": "5270-sw-90th-way-cooper-city-fl-33328",
-      "address": "5270 SW 90th Way",
-      "city": "Cooper City, FL 33328",
-      "market": "South Florida",
-      "agent": "Alex Mitkovski",
-      "price": 1650000,
-      "priceDisplay": "$1,650,000",
-      "onMls": true,
-      "zillowUrl": "https://www.zillow.com/homes/5270-SW-90th-Way-Cooper-City-FL-33328_rb/",
-      "photo": "https://photos.zillowstatic.com/fp/16a94a5baba85d7dba8542d9a8e8bd6c-cc_ft_1536.jpg",
-      "beds": "8",
-      "baths": "4",
-      "sqft": "3186"
-    },
-    {
-      "id": "5270-sw-90th-way-cooper-city-fl-33328-2",
       "address": "5270 SW 90th Way",
       "city": "Cooper City, FL 33328",
       "market": "South Florida",
@@ -448,10 +418,10 @@
       "priceDisplay": "$1,600,000",
       "onMls": true,
       "zillowUrl": "https://www.zillow.com/homes/5270-SW-90th-Way-Cooper-City-FL-33328_rb/",
-      "photo": "",
-      "beds": "",
-      "baths": "",
-      "sqft": ""
+      "photo": "https://photos.zillowstatic.com/fp/16a94a5baba85d7dba8542d9a8e8bd6c-cc_ft_1536.jpg",
+      "beds": "8",
+      "baths": "4",
+      "sqft": "3186"
     },
     {
       "id": "600-three-islands-blvd-316-hallandale-beach-fl-33009",
