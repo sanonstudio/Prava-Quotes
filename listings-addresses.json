@@ -1,7 +1,7 @@
 {
   "source": "Vreeland Real Estate company listings (OpChamp sync, from the listing tracker)",
-  "updatedAt": "2026-12-02T21:25:46.195Z",
-  "count": 44,
+  "updatedAt": "2026-12-04T15:25:46.195Z",
+  "count": 42,
   "listings": [
     {
       "id": "2919-royal-tuscan-lane-valrico-fl-33594",
@@ -247,25 +247,7 @@
       "region": "South Florida"
     },
     {
-      "id": "2500-parkview-dr-616-hallandale-beach-fl-33009",
-      "address": "2500 Parkview Dr #616",
-      "city": "Hallandale Beach",
-      "state": "FL",
-      "zip": "33009",
-      "agent": "Alex Mitkovski",
-      "region": "South Florida"
-    },
-    {
       "id": "5270-sw-90th-way-cooper-city-fl-33328",
-      "address": "5270 SW 90th Way",
-      "city": "Cooper City",
-      "state": "FL",
-      "zip": "33328",
-      "agent": "Alex Mitkovski",
-      "region": "South Florida"
-    },
-    {
-      "id": "5270-sw-90th-way-cooper-city-fl-33328-2",
       "address": "5270 SW 90th Way",
       "city": "Cooper City",
       "state": "FL",
