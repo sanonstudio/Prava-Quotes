@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T15:25:45.990Z",
-  "sourceUpdated": "December 4, 2026",
-  "count": 42,
+  "updatedAt": "2026-12-07T12:40:46.228Z",
+  "sourceUpdated": "December 7, 2026",
+  "count": 43,
   "listings": [
     {
       "id": "2919-royal-tuscan-lane-valrico-fl-33594",
@@ -512,6 +512,21 @@
       "beds": "3",
       "baths": "3",
       "sqft": "2,739"
+    },
+    {
+      "id": "1806-sw-23rd-street-fort-lauderdale-fl-33315",
+      "address": "1806 SW 23rd Street",
+      "city": "Fort Lauderdale, FL 33315",
+      "market": "South Florida",
+      "agent": "Jacqueline Wellington",
+      "price": 699000,
+      "priceDisplay": "$699,000",
+      "onMls": true,
+      "zillowUrl": "https://www.zillow.com/homes/1806-SW-23rd-Street-Fort-Lauderdale-FL-33315_rb/",
+      "photo": "",
+      "beds": "",
+      "baths": "",
+      "sqft": ""
     },
     {
       "id": "2025-oysterwood-lane-riviera-beach-fl-33410",
