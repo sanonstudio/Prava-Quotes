@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:40:46.228Z",
+  "updatedAt": "2026-12-07T22:25:48.464Z",
   "sourceUpdated": "December 7, 2026",
   "count": 43,
   "listings": [
@@ -244,6 +244,21 @@
       "sqft": "999"
     },
     {
+      "id": "3231-cold-leaf-way-green-cove-springs-fl-32043",
+      "address": "3231 Cold Leaf Way",
+      "city": "Green Cove Springs, FL 32043",
+      "market": "Jacksonville",
+      "agent": "Cyndi Frost Perron",
+      "price": 310000,
+      "priceDisplay": "$310,000",
+      "onMls": true,
+      "zillowUrl": "https://www.zillow.com/homes/3231-Cold-Leaf-Way-Green-Cove-Springs-FL-32043_rb/",
+      "photo": "https://photos.zillowstatic.com/fp/514c4298668e7bdb40959c15587be17e-cc_ft_1536.jpg",
+      "beds": "3",
+      "baths": "2",
+      "sqft": "1654"
+    },
+    {
       "id": "8585-floorstone-mill-drive-jacksonville-fl-32244",
       "address": "8585 Floorstone Mill Drive",
       "city": "Jacksonville, FL 32244",
@@ -257,21 +272,6 @@
       "beds": "3",
       "baths": "2",
       "sqft": "1935"
-    },
-    {
-      "id": "3231-cold-leaf-way-green-cove-springs-fl-32043",
-      "address": "3231 Cold Leaf Way",
-      "city": "Green Cove Springs, FL 32043",
-      "market": "Jacksonville",
-      "agent": "Cynthia Frost-Perron",
-      "price": 310000,
-      "priceDisplay": "$310,000",
-      "onMls": true,
-      "zillowUrl": "https://www.zillow.com/homes/3231-Cold-Leaf-Way-Green-Cove-Springs-FL-32043_rb/",
-      "photo": "https://photos.zillowstatic.com/fp/514c4298668e7bdb40959c15587be17e-cc_ft_1536.jpg",
-      "beds": "3",
-      "baths": "2",
-      "sqft": "1654"
     },
     {
       "id": "5246-devron-driv-jacksonville-fl-33209",
