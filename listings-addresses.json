@@ -1,6 +1,6 @@
 {
   "source": "Vreeland Real Estate company listings (OpChamp sync, from the listing tracker)",
-  "updatedAt": "2026-12-07T12:40:46.359Z",
+  "updatedAt": "2026-12-07T22:25:48.618Z",
   "count": 43,
   "listings": [
     {
@@ -148,21 +148,21 @@
       "region": "Jacksonville"
     },
     {
+      "id": "3231-cold-leaf-way-green-cove-springs-fl-32043",
+      "address": "3231 Cold Leaf Way",
+      "city": "Green Cove Springs",
+      "state": "FL",
+      "zip": "32043",
+      "agent": "Cyndi Frost Perron",
+      "region": "Jacksonville"
+    },
+    {
       "id": "8585-floorstone-mill-drive-jacksonville-fl-32244",
       "address": "8585 Floorstone Mill Drive",
       "city": "Jacksonville",
       "state": "FL",
       "zip": "32244",
       "agent": "Cyndi Frost Perron",
-      "region": "Jacksonville"
-    },
-    {
-      "id": "3231-cold-leaf-way-green-cove-springs-fl-32043",
-      "address": "3231 Cold Leaf Way",
-      "city": "Green Cove Springs",
-      "state": "FL",
-      "zip": "32043",
-      "agent": "Cynthia Frost-Perron",
       "region": "Jacksonville"
     },
     {
