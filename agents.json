@@ -1,7 +1,7 @@
 {
   "source": "Vreeland Real Estate agent roster (OpChamp staff, public fields only)",
-  "updatedAt": "2026-12-08T13:20:36.225Z",
-  "count": 51,
+  "updatedAt": "2026-12-08T20:20:37.040Z",
+  "count": 50,
   "agents": [
     {
       "slug": "alex-mitkovski",
@@ -56,22 +56,6 @@
       "licenseNumber": "SL3351655",
       "headshotUrl": "https://drive.google.com/thumbnail?id=1Iqm6NFldD3jZE6t59QX6CmvNy87q4g_3&sz=w600",
       "bio": [],
-      "carriedOver": true,
-      "legacySlugs": []
-    },
-    {
-      "slug": "brianna-dean",
-      "fullName": "Brianna Dean",
-      "title": "Realtor",
-      "market": "Jacksonville",
-      "teamLead": "",
-      "email": "brianna@vreelandre.com",
-      "phone": "(904) 664-0023",
-      "licenseNumber": "SL3627394",
-      "headshotUrl": "https://drive.google.com/thumbnail?id=1gBbszZzi8W8StDImnfaruaUL_QDd-uh6&sz=w600",
-      "bio": [
-        "Hi! My name is Brianna Dean and I am a Realtor located in Jacksonville Florida. I serve all surrounding counties outside of Jacksonville as well. Not only do I help guide you through the Home Buying process, I create friendships and true life bonds with my clients and the people I have the pleasure to assist. The bond we create helps my clients to not only feel seen but heard, along with a sense of trust! My clients know when they come to me for help that they can relax and put their utmost trust in me to get the job done. That trust alone opens the door to their new home! If you are in search of a new home no matter how big or small, please do not hesitate to reach out to me. Not only am I waiting for your call, I'm expecting it and I am available with undivided attention! I look forward to meeting you, laughing with you and celebrating with you as you embark on this amazing road to your new home, business or investment! See you soon!"
-      ],
       "carriedOver": true,
       "legacySlugs": []
     },
