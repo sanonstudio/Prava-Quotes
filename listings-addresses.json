@@ -1,6 +1,6 @@
 {
   "source": "Vreeland Real Estate company listings (OpChamp sync, from the listing tracker)",
-  "updatedAt": "2026-12-07T22:25:48.618Z",
+  "updatedAt": "2026-12-10T16:10:51.167Z",
   "count": 43,
   "listings": [
     {
@@ -220,8 +220,8 @@
       "region": "Jacksonville"
     },
     {
-      "id": "1849-s-ocean-dr-1509-hallandale-beach-fl-33009",
-      "address": "1849 S Ocean Dr #1509",
+      "id": "1849-s-ocean-drive-1509-hallandale-beach-fl-33009",
+      "address": "1849 S Ocean Drive #1509",
       "city": "Hallandale Beach",
       "state": "FL",
       "zip": "33009",
@@ -256,9 +256,9 @@
       "region": "South Florida"
     },
     {
-      "id": "600-three-islands-blvd-316-hallandale-beach-fl-33009",
+      "id": "600-three-islands-blvd-316-hallandale-fl-33009",
       "address": "600 Three Islands Blvd #316",
-      "city": "Hallandale Beach",
+      "city": "Hallandale",
       "state": "FL",
       "zip": "33009",
       "agent": "Alex Mitkovski",
