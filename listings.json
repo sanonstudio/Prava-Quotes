@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:10:51.064Z",
+  "updatedAt": "2026-12-10T22:10:45.175Z",
   "sourceUpdated": "December 10, 2026",
   "count": 43,
   "listings": [
@@ -373,10 +373,10 @@
       "priceDisplay": "$345,000",
       "onMls": true,
       "zillowUrl": "https://www.zillow.com/homes/1849-S-Ocean-Drive-1509-Hallandale-Beach-FL-33009_rb/",
-      "photo": "",
-      "beds": "",
-      "baths": "",
-      "sqft": ""
+      "photo": "https://photos.zillowstatic.com/fp/79f1157382cbc7fb33e5f102c7c1c64e-cc_ft_1536.jpg",
+      "beds": "2",
+      "baths": "2",
+      "sqft": "1200"
     },
     {
       "id": "2101-atlantic-shores-blvd-120-hallandale-beach-fl-33009",
@@ -433,10 +433,10 @@
       "priceDisplay": "$215,000",
       "onMls": true,
       "zillowUrl": "https://www.zillow.com/homes/600-Three-Islands-Blvd-316-Hallandale-FL-33009_rb/",
-      "photo": "",
-      "beds": "",
-      "baths": "",
-      "sqft": ""
+      "photo": "https://photos.zillowstatic.com/fp/e5789f3e1cd17a152f76f2d186f53e18-cc_ft_1536.jpg",
+      "beds": "1",
+      "baths": "2",
+      "sqft": "1000"
     },
     {
       "id": "601-three-islands-blvd-117-hallandale-beach-fl-33009",
