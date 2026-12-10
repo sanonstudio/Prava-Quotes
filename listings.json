@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T22:25:48.464Z",
-  "sourceUpdated": "December 7, 2026",
+  "updatedAt": "2026-12-10T16:10:51.064Z",
+  "sourceUpdated": "December 10, 2026",
   "count": 43,
   "listings": [
     {
@@ -364,19 +364,19 @@
       "sqft": "1,456"
     },
     {
-      "id": "1849-s-ocean-dr-1509-hallandale-beach-fl-33009",
-      "address": "1849 S Ocean Dr #1509",
+      "id": "1849-s-ocean-drive-1509-hallandale-beach-fl-33009",
+      "address": "1849 S Ocean Drive #1509",
       "city": "Hallandale Beach, FL 33009",
       "market": "South Florida",
       "agent": "Alex Mitkovski",
-      "price": 359000,
-      "priceDisplay": "$359,000",
+      "price": 345000,
+      "priceDisplay": "$345,000",
       "onMls": true,
-      "zillowUrl": "https://www.zillow.com/homes/1849-S-Ocean-Dr-1509-Hallandale-Beach-FL-33009_rb/",
-      "photo": "https://photos.zillowstatic.com/fp/79f1157382cbc7fb33e5f102c7c1c64e-cc_ft_1536.jpg",
-      "beds": "2",
-      "baths": "2",
-      "sqft": "1200"
+      "zillowUrl": "https://www.zillow.com/homes/1849-S-Ocean-Drive-1509-Hallandale-Beach-FL-33009_rb/",
+      "photo": "",
+      "beds": "",
+      "baths": "",
+      "sqft": ""
     },
     {
       "id": "2101-atlantic-shores-blvd-120-hallandale-beach-fl-33009",
@@ -384,8 +384,8 @@
       "city": "Hallandale Beach, FL 33009",
       "market": "South Florida",
       "agent": "Alex Mitkovski",
-      "price": 299000,
-      "priceDisplay": "$299,000",
+      "price": 310000,
+      "priceDisplay": "$310,000",
       "onMls": true,
       "zillowUrl": "https://www.zillow.com/homes/2101-Atlantic-Shores-Blvd-120-Hallandale-Beach-FL-33009_rb/",
       "photo": "https://photos.zillowstatic.com/fp/1733b415d586dec65dcc3466e0cc03f8-cc_ft_1536.jpg",
@@ -424,19 +424,19 @@
       "sqft": "3186"
     },
     {
-      "id": "600-three-islands-blvd-316-hallandale-beach-fl-33009",
+      "id": "600-three-islands-blvd-316-hallandale-fl-33009",
       "address": "600 Three Islands Blvd #316",
-      "city": "Hallandale Beach, FL 33009",
+      "city": "Hallandale, FL 33009",
       "market": "South Florida",
       "agent": "Alex Mitkovski",
-      "price": 220000,
-      "priceDisplay": "$220,000",
+      "price": 215000,
+      "priceDisplay": "$215,000",
       "onMls": true,
-      "zillowUrl": "https://www.zillow.com/homes/600-Three-Islands-Blvd-316-Hallandale-Beach-FL-33009_rb/",
-      "photo": "https://photos.zillowstatic.com/fp/e5789f3e1cd17a152f76f2d186f53e18-cc_ft_1536.jpg",
-      "beds": "1",
-      "baths": "2",
-      "sqft": "1000"
+      "zillowUrl": "https://www.zillow.com/homes/600-Three-Islands-Blvd-316-Hallandale-FL-33009_rb/",
+      "photo": "",
+      "beds": "",
+      "baths": "",
+      "sqft": ""
     },
     {
       "id": "601-three-islands-blvd-117-hallandale-beach-fl-33009",
@@ -459,8 +459,8 @@
       "city": "Hallandale Beach, FL 33009",
       "market": "South Florida",
       "agent": "Alex Mitkovski",
-      "price": 225000,
-      "priceDisplay": "$225,000",
+      "price": 224999,
+      "priceDisplay": "$224,999",
       "onMls": true,
       "zillowUrl": "https://www.zillow.com/homes/701-Three-Islands-Blvd-506-Hallandale-Beach-FL-33009_rb/",
       "photo": "https://photos.zillowstatic.com/fp/cc0a788eaf2eac61b667a749f7eac585-cc_ft_1536.jpg",
