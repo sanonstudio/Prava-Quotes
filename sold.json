@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-10T16:06:07.721Z",
+  "updatedAt": "2026-12-11T16:06:06.973Z",
   "count": 100,
   "sales": [
+    {
+      "photo": "https://photos.zillowstatic.com/fp/3e9356784aa996de40d0c479cbaa0845-cc_ft_1536.jpg",
+      "price": "$360,000",
+      "address": "1121 NW 41st Ln",
+      "city": "Fort Lauderdale, FL 33313",
+      "beds": "3",
+      "baths_str": "3",
+      "sqft": "1,496",
+      "agent": "Vanessa Hernandez",
+      "has_agent": true,
+      "role": "Buyer's Agent",
+      "date": "December 10, 2026",
+      "year_built": null,
+      "is_both_sides_vre": false
+    },
     {
       "photo": "https://photos.zillowstatic.com/fp/1f6e863f657ae79b431f718d113e0f4a-cc_ft_1536.jpg",
       "price": "$190,000",
@@ -1483,21 +1498,6 @@
       "agent": "",
       "has_agent": false,
       "role": "Buyer's Agent",
-      "date": "July 17, 2026",
-      "year_built": null,
-      "is_both_sides_vre": false
-    },
-    {
-      "photo": "https://photos.zillowstatic.com/fp/a283b8d78120078bb6cdf279f30d4b3f-cc_ft_1536.jpg",
-      "price": "$400,000",
-      "address": "1830 NW 26th Ter",
-      "city": "Fort Lauderdale, FL 33311",
-      "beds": "5",
-      "baths_str": "3",
-      "sqft": "825",
-      "agent": "Vanessa Hernandez",
-      "has_agent": true,
-      "role": "Listing Agent",
       "date": "July 17, 2026",
       "year_built": null,
       "is_both_sides_vre": false
