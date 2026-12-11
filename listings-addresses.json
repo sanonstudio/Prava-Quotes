@@ -1,7 +1,7 @@
 {
   "source": "Vreeland Real Estate company listings (OpChamp sync, from the listing tracker)",
-  "updatedAt": "2026-12-10T16:10:51.167Z",
-  "count": 43,
+  "updatedAt": "2026-12-11T13:40:50.767Z",
+  "count": 45,
   "listings": [
     {
       "id": "2919-royal-tuscan-lane-valrico-fl-33594",
@@ -280,6 +280,24 @@
       "state": "FL",
       "zip": "33009",
       "agent": "Alex Mitkovski",
+      "region": "South Florida"
+    },
+    {
+      "id": "13725-nw-4th-court-north-miami-fl-33168",
+      "address": "13725 NW 4th Court",
+      "city": "North Miami",
+      "state": "FL",
+      "zip": "33168",
+      "agent": "Ana Maria Ruiz",
+      "region": "South Florida"
+    },
+    {
+      "id": "214-sw-1st-avenue-dania-fl-33004",
+      "address": "214 SW 1st Avenue",
+      "city": "Dania",
+      "state": "FL",
+      "zip": "33004",
+      "agent": "Ana Maria Ruiz",
       "region": "South Florida"
     },
     {
