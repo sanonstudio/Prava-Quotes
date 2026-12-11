@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T22:10:45.175Z",
-  "sourceUpdated": "December 10, 2026",
-  "count": 43,
+  "updatedAt": "2026-12-11T13:40:50.516Z",
+  "sourceUpdated": "December 11, 2026",
+  "count": 45,
   "listings": [
     {
       "id": "2919-royal-tuscan-lane-valrico-fl-33594",
@@ -467,6 +467,36 @@
       "beds": "1",
       "baths": "1",
       "sqft": "820"
+    },
+    {
+      "id": "13725-nw-4th-court-north-miami-fl-33168",
+      "address": "13725 NW 4th Court",
+      "city": "North Miami, FL 33168",
+      "market": "South Florida",
+      "agent": "Ana Maria Ruiz",
+      "price": 635000,
+      "priceDisplay": "$635,000",
+      "onMls": true,
+      "zillowUrl": "https://www.zillow.com/homes/13725-NW-4th-Court-North-Miami-FL-33168_rb/",
+      "photo": "",
+      "beds": "",
+      "baths": "",
+      "sqft": ""
+    },
+    {
+      "id": "214-sw-1st-avenue-dania-fl-33004",
+      "address": "214 SW 1st Avenue",
+      "city": "Dania, FL 33004",
+      "market": "South Florida",
+      "agent": "Ana Maria Ruiz",
+      "price": 550000,
+      "priceDisplay": "$550,000",
+      "onMls": true,
+      "zillowUrl": "https://www.zillow.com/homes/214-SW-1st-Avenue-Dania-FL-33004_rb/",
+      "photo": "",
+      "beds": "",
+      "baths": "",
+      "sqft": ""
     },
     {
       "id": "4520-southwest-40th-street-west-park-fl-33023",
