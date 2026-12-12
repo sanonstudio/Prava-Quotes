@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:06:06.973Z",
+  "updatedAt": "2026-12-12T17:05:02.512Z",
   "count": 100,
   "sales": [
     {
@@ -1488,15 +1488,15 @@
       "is_both_sides_vre": false
     },
     {
-      "photo": "https://maps.googleapis.com/maps/api/streetview?location=145+Roycourt+Cir%2C+Royal+Palm+Beach%2C+FL+33411&size=550x413&key=AIzaSyARFMLB1na-BBWf7_R3-5YOQQaHqEJf6RQ&source=outdoor&&signature=YFmatw2pOJandsA4wirPk3o9HHs=",
-      "price": "$549,000",
-      "address": "145 Roycourt Circle",
-      "city": "Royal Palm Beach, FL 33411",
+      "photo": "https://photos.zillowstatic.com/fp/40fb45d0bef7adf0ea964fb9fa9c126f-cc_ft_1536.jpg",
+      "price": "$480,000",
+      "address": "4824 Chantilly Road",
+      "city": "Lake Worth, FL 33467",
       "beds": "3",
-      "baths_str": "2",
-      "sqft": "1,556",
-      "agent": "",
-      "has_agent": false,
+      "baths_str": "3",
+      "sqft": "1,826",
+      "agent": "Christopher Peck",
+      "has_agent": true,
       "role": "Buyer's Agent",
       "date": "July 17, 2026",
       "year_built": null,
