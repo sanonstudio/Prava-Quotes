@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T13:40:50.516Z",
-  "sourceUpdated": "December 11, 2026",
-  "count": 45,
+  "updatedAt": "2026-12-15T15:55:47.030Z",
+  "sourceUpdated": "December 15, 2026",
+  "count": 46,
   "listings": [
     {
       "id": "2919-royal-tuscan-lane-valrico-fl-33594",
@@ -274,6 +274,21 @@
       "sqft": "1935"
     },
     {
+      "id": "132-nottingham-drive-e-st-johns-fl-32259",
+      "address": "132 Nottingham Drive E",
+      "city": "St. Johns, FL 32259",
+      "market": "Jacksonville",
+      "agent": "Justin Hahn",
+      "price": 445000,
+      "priceDisplay": "$445,000",
+      "onMls": true,
+      "zillowUrl": "https://www.zillow.com/homes/132-Nottingham-Drive-E-St-Johns-FL-32259_rb/",
+      "photo": "",
+      "beds": "",
+      "baths": "",
+      "sqft": ""
+    },
+    {
       "id": "5246-devron-driv-jacksonville-fl-33209",
       "address": "5246 Devron Driv",
       "city": "Jacksonville, FL 33209",
@@ -439,19 +454,19 @@
       "sqft": "1000"
     },
     {
-      "id": "601-three-islands-blvd-117-hallandale-beach-fl-33009",
+      "id": "601-three-islands-blvd-117-hallandale-fl-33009",
       "address": "601 Three Islands Blvd #117",
-      "city": "Hallandale Beach, FL 33009",
+      "city": "Hallandale, FL 33009",
       "market": "South Florida",
       "agent": "Alex Mitkovski",
       "price": 315000,
       "priceDisplay": "$315,000",
       "onMls": true,
-      "zillowUrl": "https://www.zillow.com/homes/601-Three-Islands-Blvd-117-Hallandale-Beach-FL-33009_rb/",
-      "photo": "https://photos.zillowstatic.com/fp/f128f374e9ad3519d1022337829f9885-cc_ft_1536.jpg",
-      "beds": "2",
-      "baths": "2",
-      "sqft": "1210"
+      "zillowUrl": "https://www.zillow.com/homes/601-Three-Islands-Blvd-117-Hallandale-FL-33009_rb/",
+      "photo": "",
+      "beds": "",
+      "baths": "",
+      "sqft": ""
     },
     {
       "id": "701-three-islands-blvd-506-hallandale-beach-fl-33009",
