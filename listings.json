@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T15:55:47.030Z",
-  "sourceUpdated": "December 15, 2026",
-  "count": 46,
+  "updatedAt": "2026-12-16T22:10:46.382Z",
+  "sourceUpdated": "December 16, 2026",
+  "count": 47,
   "listings": [
     {
       "id": "2919-royal-tuscan-lane-valrico-fl-33594",
@@ -617,6 +617,21 @@
       "beds": "2",
       "baths": "2",
       "sqft": "1190"
+    },
+    {
+      "id": "262-bedford-k-west-palm-beach-fl-33417",
+      "address": "262 Bedford K",
+      "city": "West Palm Beach, FL 33417",
+      "market": "South Florida",
+      "agent": "Margaret Romanowich",
+      "price": 79900,
+      "priceDisplay": "$79,900",
+      "onMls": true,
+      "zillowUrl": "https://www.zillow.com/homes/262-Bedford-K-West-Palm-Beach-FL-33417_rb/",
+      "photo": "",
+      "beds": "",
+      "baths": "",
+      "sqft": ""
     },
     {
       "id": "670-monaco-ct-n-delray-beach-fl-33446",
