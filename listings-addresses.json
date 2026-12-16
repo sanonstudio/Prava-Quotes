@@ -1,7 +1,7 @@
 {
   "source": "Vreeland Real Estate company listings (OpChamp sync, from the listing tracker)",
-  "updatedAt": "2026-12-15T15:55:47.239Z",
-  "count": 46,
+  "updatedAt": "2026-12-16T22:10:46.495Z",
+  "count": 47,
   "listings": [
     {
       "id": "2919-royal-tuscan-lane-valrico-fl-33594",
@@ -370,6 +370,15 @@
       "state": "FL",
       "zip": "33181",
       "agent": "Leo Boodie",
+      "region": "South Florida"
+    },
+    {
+      "id": "262-bedford-k-west-palm-beach-fl-33417",
+      "address": "262 Bedford K",
+      "city": "West Palm Beach",
+      "state": "FL",
+      "zip": "33417",
+      "agent": "Margaret Romanowich",
       "region": "South Florida"
     },
     {
