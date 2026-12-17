@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:10:46.382Z",
+  "updatedAt": "2026-12-17T23:10:46.846Z",
   "sourceUpdated": "December 16, 2026",
   "count": 47,
   "listings": [
@@ -283,10 +283,10 @@
       "priceDisplay": "$445,000",
       "onMls": true,
       "zillowUrl": "https://www.zillow.com/homes/132-Nottingham-Drive-E-St-Johns-FL-32259_rb/",
-      "photo": "",
-      "beds": "",
-      "baths": "",
-      "sqft": ""
+      "photo": "https://photos.zillowstatic.com/fp/c2613fc9929ac1181d1ef8fa29f4aa56-cc_ft_1536.jpg",
+      "beds": "3",
+      "baths": "2",
+      "sqft": "1850"
     },
     {
       "id": "5246-devron-driv-jacksonville-fl-33209",
@@ -463,10 +463,10 @@
       "priceDisplay": "$315,000",
       "onMls": true,
       "zillowUrl": "https://www.zillow.com/homes/601-Three-Islands-Blvd-117-Hallandale-FL-33009_rb/",
-      "photo": "",
-      "beds": "",
-      "baths": "",
-      "sqft": ""
+      "photo": "https://photos.zillowstatic.com/fp/f128f374e9ad3519d1022337829f9885-cc_ft_1536.jpg",
+      "beds": "2",
+      "baths": "2",
+      "sqft": "1210"
     },
     {
       "id": "701-three-islands-blvd-506-hallandale-beach-fl-33009",
