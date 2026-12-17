@@ -1,6 +1,6 @@
 {
   "source": "Vreeland Real Estate agent roster (OpChamp staff, public fields only)",
-  "updatedAt": "2026-12-17T14:20:44.161Z",
+  "updatedAt": "2026-12-17T17:20:36.101Z",
   "count": 50,
   "agents": [
     {
@@ -36,7 +36,7 @@
       "fullName": "Anton Brill",
       "title": "Realtor",
       "market": "Broward",
-      "teamLead": "",
+      "teamLead": "Scott McAnany",
       "email": "antonb@vreelandre.com",
       "phone": "(954) 835-4908",
       "licenseNumber": "",
@@ -154,7 +154,7 @@
       "fullName": "Erik Alvarez",
       "title": "Realtor",
       "market": "Miami",
-      "teamLead": "",
+      "teamLead": "Justin Hahn",
       "email": "erik@vreelandre.com",
       "phone": "(786) 613-4660",
       "licenseNumber": "",
