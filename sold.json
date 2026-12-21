@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:06:07.193Z",
+  "updatedAt": "2026-12-21T00:32:26.277Z",
   "count": 100,
   "sales": [
     {
@@ -678,6 +678,21 @@
       "is_both_sides_vre": false
     },
     {
+      "photo": "https://photos.zillowstatic.com/fp/6a99cf99226970de33a9dcf84add1844-cc_ft_1536.jpg",
+      "price": "$450,000",
+      "address": "1210 NW 135th St",
+      "city": "North Miami, FL 33167",
+      "beds": "4",
+      "baths_str": "2",
+      "sqft": "1,317",
+      "agent": "Vanessa Hernandez",
+      "has_agent": true,
+      "role": "Buyer's Agent",
+      "date": "September 18, 2026",
+      "year_built": null,
+      "is_both_sides_vre": false
+    },
+    {
       "photo": "https://photos.zillowstatic.com/fp/b7fd0259fa138cf77bb91b49321d4c2e-cc_ft_1536.jpg",
       "price": "$275,000",
       "address": "10950 NW 82nd St Unit 115",
@@ -701,21 +716,6 @@
       "baths_str": "3",
       "sqft": "1,480",
       "agent": "Justin Hahn",
-      "has_agent": true,
-      "role": "Buyer's Agent",
-      "date": "September 18, 2026",
-      "year_built": null,
-      "is_both_sides_vre": false
-    },
-    {
-      "photo": "https://photos.zillowstatic.com/fp/6a99cf99226970de33a9dcf84add1844-cc_ft_1536.jpg",
-      "price": "$450,000",
-      "address": "1210 NW 135th St",
-      "city": "North Miami, FL 33167",
-      "beds": "4",
-      "baths_str": "2",
-      "sqft": "1,317",
-      "agent": "Vanessa Hernandez",
       "has_agent": true,
       "role": "Buyer's Agent",
       "date": "September 18, 2026",
