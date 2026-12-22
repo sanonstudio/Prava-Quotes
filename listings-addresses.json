@@ -1,7 +1,7 @@
 {
   "source": "Vreeland Real Estate company listings (OpChamp sync, from the listing tracker)",
-  "updatedAt": "2026-12-21T16:40:46.971Z",
-  "count": 45,
+  "updatedAt": "2026-12-22T14:40:49.914Z",
+  "count": 46,
   "listings": [
     {
       "id": "2919-royal-tuscan-lane-valrico-fl-33594",
@@ -316,6 +316,15 @@
       "state": "FL",
       "zip": "33023",
       "agent": "Ana Maria Ruiz",
+      "region": "South Florida"
+    },
+    {
+      "id": "31-baywater-court-ormond-beach-fl-32174",
+      "address": "31 Baywater Court",
+      "city": "Ormond Beach",
+      "state": "FL",
+      "zip": "32174",
+      "agent": "Charlotte Lapina",
       "region": "South Florida"
     },
     {
