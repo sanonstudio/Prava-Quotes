@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T16:40:46.865Z",
-  "sourceUpdated": "December 21, 2026",
-  "count": 45,
+  "updatedAt": "2026-12-22T14:40:49.719Z",
+  "sourceUpdated": "December 22, 2026",
+  "count": 46,
   "listings": [
     {
       "id": "2919-royal-tuscan-lane-valrico-fl-33594",
@@ -523,6 +523,21 @@
       "priceDisplay": "$500,000",
       "onMls": true,
       "zillowUrl": "https://www.zillow.com/homes/4520-Southwest-40th-Street-West-Park-FL-33023_rb/",
+      "photo": "",
+      "beds": "",
+      "baths": "",
+      "sqft": ""
+    },
+    {
+      "id": "31-baywater-court-ormond-beach-fl-32174",
+      "address": "31 Baywater Court",
+      "city": "Ormond Beach, FL 32174",
+      "market": "South Florida",
+      "agent": "Charlotte Lapina",
+      "price": 305100,
+      "priceDisplay": "$305,100",
+      "onMls": true,
+      "zillowUrl": "https://www.zillow.com/homes/31-Baywater-Court-Ormond-Beach-FL-32174_rb/",
       "photo": "",
       "beds": "",
       "baths": "",
