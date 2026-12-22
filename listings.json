@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:40:49.719Z",
+  "updatedAt": "2026-12-22T22:10:49.732Z",
   "sourceUpdated": "December 22, 2026",
   "count": 46,
   "listings": [
@@ -538,10 +538,10 @@
       "priceDisplay": "$305,100",
       "onMls": true,
       "zillowUrl": "https://www.zillow.com/homes/31-Baywater-Court-Ormond-Beach-FL-32174_rb/",
-      "photo": "",
-      "beds": "",
-      "baths": "",
-      "sqft": ""
+      "photo": "https://photos.zillowstatic.com/fp/9f11c97cbe56f2b4113d05f2bbbca88c-cc_ft_1536.jpg",
+      "beds": "3",
+      "baths": "2",
+      "sqft": "1354"
     },
     {
       "id": "2820-ne-201st-terr-f326-aventura-fl-33180",
