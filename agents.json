@@ -1,7 +1,7 @@
 {
   "source": "Vreeland Real Estate agent roster (OpChamp staff, public fields only)",
-  "updatedAt": "2026-12-22T15:21:17.372Z",
-  "count": 49,
+  "updatedAt": "2026-12-22T17:20:39.076Z",
+  "count": 48,
   "agents": [
     {
       "slug": "alex-mitkovski",
@@ -209,22 +209,6 @@
         "Gabriel Fenelon is a real estate agent helping clients buy and sell homes across Broward County, including Fort Lauderdale, Hollywood, and Pompano Beach. With a strong focus on local market knowledge and a commitment to client success, Gabriel makes sure every deal feels clear, well-informed, and handled with care.",
         "Whether you're buying a condo in Fort Lauderdale, selling a home in Hollywood, or searching for investment property in Pompano Beach, Gabriel offers the strategy, communication, and service you need to make smart moves in South Florida's fast-paced market. Clients appreciate his approachable style, honest advice, and ability to keep the process moving without the stress.",
         "Ready to buy or sell in Broward County? Reach out to Gabriel Fenelon today and work with a local agent who knows the area and puts your goals first."
-      ],
-      "carriedOver": true,
-      "legacySlugs": []
-    },
-    {
-      "slug": "hannah-thorn",
-      "fullName": "Hannah Thorn",
-      "title": "Realtor",
-      "market": "Tampa",
-      "teamLead": "",
-      "email": "hthorn@vreelandre.com",
-      "phone": "(813) 544-3905",
-      "licenseNumber": "SL3531819",
-      "headshotUrl": "https://drive.google.com/thumbnail?id=1qyNB53jXTzyIJUkfNd1Cf8t9rHOGYlD7&sz=w600",
-      "bio": [
-        "My name is Hannah Thorn, I am a Real Estate Agent and Mortgage Loan Originator with Vreeland Real Estate / 14 Days To Close. I specialize in residential home purchases in Florida, and am based out of Tampa."
       ],
       "carriedOver": true,
       "legacySlugs": []
