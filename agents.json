@@ -1,7 +1,7 @@
 {
   "source": "Vreeland Real Estate agent roster (OpChamp staff, public fields only)",
-  "updatedAt": "2026-12-17T19:21:00.284Z",
-  "count": 50,
+  "updatedAt": "2026-12-22T15:21:17.372Z",
+  "count": 49,
   "agents": [
     {
       "slug": "alex-mitkovski",
@@ -414,24 +414,6 @@
       ],
       "carriedOver": true,
       "legacySlugs": []
-    },
-    {
-      "slug": "katie-gale",
-      "fullName": "Katie Gale",
-      "title": "Realtor",
-      "market": "Palm Beach",
-      "teamLead": "Justin Hahn",
-      "email": "katieg@vreelandre.com",
-      "phone": "(561) 220-3884",
-      "licenseNumber": "BK3335689",
-      "headshotUrl": "https://drive.google.com/thumbnail?id=1dkpOSud0PTAlps2Wf-wFJUSv5hyOyhyr&sz=w600",
-      "bio": [
-        "Katherine Gale is an enthusiastic and confident real estate agent who takes great pride in finding her clientele spectacular homes and great investments. Ms. Gale has experience in the hospitality and real estate industries in Florida, New York, and Asia. Katherine Gale is the fourth generation of a real estate family whose legacy stretches back to 1922. She is the great-granddaughter of Daniel Gale, founder of Daniel Gale Sotheby’s International Realty and daughter of international real estate developer Stan Gale, chairman and managing partner of Gale International, an integrated real estate development company dedicated to the creation of city-scale living and working environments. Actively involved in her family’s numerous enterprises, Ms. Gale has been engaged in the marketing and promotion of Songdo International Business District, a $35 billion city-scale development rising on the western coast of the Korean peninsula. Songdo IBD, currently 40% complete and with a completion date slated for 2016, is touted as one of the world’s first sustainable, connected, smart cities. Ms. Gale received her Bachelor of Science degree in Business Administration and her Master of Business Administration degree, specializing in mass media and communication, from Lynn University in Boca Raton, FL. In addition she also oversaw the opening and management of a luxury boutique hotel in Delray Beach, FL. Previously Ms. Gale was in Manhattan perusing her real estate career with the fastest growing and innovatively savvy company Nest Seekers International. She was a member and director of operations on one of the most noteworthy and successful Teams within the firm. Specializing in Manhattan luxury sales market, working with buyers, sellers and brokers alike quickly became second nature to Ms. Gale. After her success in the New York City market, she has made the decision to continue her real estate career on Long Island. Ms. Gale has joined non-other than Long Island’s premier and established Real Estate Agency, Daniel Gale Sotheby’s International Realty to continue her own legacy of creating dynamic living and working environments for communities around the world."
-      ],
-      "carriedOver": true,
-      "legacySlugs": [
-        "katherine-gale"
-      ]
     },
     {
       "slug": "kianna-woods",
