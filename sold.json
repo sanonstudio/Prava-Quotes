@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:13:20.523Z",
+  "updatedAt": "2026-12-23T10:06:10.259Z",
   "count": 100,
   "sales": [
     {
@@ -873,21 +873,6 @@
       "is_both_sides_vre": false
     },
     {
-      "photo": "https://photos.zillowstatic.com/fp/ef69e5ad16dee9a37ae5c51f07e9b5b0-cc_ft_1536.jpg",
-      "price": "$479,900",
-      "address": "455 E Crisafulli Rd",
-      "city": "Merritt Island, FL 32953",
-      "beds": "4",
-      "baths_str": "2",
-      "sqft": "1,860",
-      "agent": "Helena Caillot",
-      "has_agent": true,
-      "role": "Buyer's Agent",
-      "date": "August 28, 2026",
-      "year_built": null,
-      "is_both_sides_vre": false
-    },
-    {
       "photo": "https://photos.zillowstatic.com/fp/fd8815a70f7cd70cee2a135ea1ee198e-cc_ft_1536.jpg",
       "price": "$290,000",
       "address": "6932 Monarch Park Drive",
@@ -896,6 +881,21 @@
       "baths_str": "2",
       "sqft": "1,540",
       "agent": "Hannah Thorn",
+      "has_agent": true,
+      "role": "Buyer's Agent",
+      "date": "August 28, 2026",
+      "year_built": null,
+      "is_both_sides_vre": false
+    },
+    {
+      "photo": "https://photos.zillowstatic.com/fp/ef69e5ad16dee9a37ae5c51f07e9b5b0-cc_ft_1536.jpg",
+      "price": "$479,900",
+      "address": "455 E Crisafulli Rd",
+      "city": "Merritt Island, FL 32953",
+      "beds": "4",
+      "baths_str": "2",
+      "sqft": "1,860",
+      "agent": "Helena Caillot",
       "has_agent": true,
       "role": "Buyer's Agent",
       "date": "August 28, 2026",
@@ -1128,6 +1128,21 @@
       "is_both_sides_vre": false
     },
     {
+      "photo": "https://photos.zillowstatic.com/fp/b3021d85dd47fc7ecd44324cd0314e5e-cc_ft_1536.jpg",
+      "price": "$260,000",
+      "address": "6311 99TH Way N #11f",
+      "city": "Saint Petersburg, FL 33708",
+      "beds": "2",
+      "baths_str": "2",
+      "sqft": "1,250",
+      "agent": "Hannah Thorn",
+      "has_agent": true,
+      "role": "Buyer's Agent",
+      "date": "July 31, 2026",
+      "year_built": null,
+      "is_both_sides_vre": false
+    },
+    {
       "photo": "https://photos.zillowstatic.com/fp/fe623d1ebc1e3ed68483c739210946a5-cc_ft_1536.jpg",
       "price": "$368,990",
       "address": "9983 Morning Meadowlark Trail",
@@ -1181,21 +1196,6 @@
       "baths_str": "2",
       "sqft": "1,545",
       "agent": "Samer Ortiz",
-      "has_agent": true,
-      "role": "Buyer's Agent",
-      "date": "July 31, 2026",
-      "year_built": null,
-      "is_both_sides_vre": false
-    },
-    {
-      "photo": "https://photos.zillowstatic.com/fp/b3021d85dd47fc7ecd44324cd0314e5e-cc_ft_1536.jpg",
-      "price": "$260,000",
-      "address": "6311 99TH Way N #11f",
-      "city": "Saint Petersburg, FL 33708",
-      "beds": "2",
-      "baths_str": "2",
-      "sqft": "1,250",
-      "agent": "Hannah Thorn",
       "has_agent": true,
       "role": "Buyer's Agent",
       "date": "July 31, 2026",
