@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:10:49.732Z",
+  "updatedAt": "2026-12-24T22:10:45.536Z",
   "sourceUpdated": "December 22, 2026",
   "count": 46,
   "listings": [
@@ -613,10 +613,10 @@
       "priceDisplay": "$79,900",
       "onMls": true,
       "zillowUrl": "https://www.zillow.com/homes/262-Bedford-K-West-Palm-Beach-FL-33417_rb/",
-      "photo": "",
-      "beds": "",
-      "baths": "",
-      "sqft": ""
+      "photo": "https://photos.zillowstatic.com/fp/d599c3237002c36ad1dff9c9376cda01-cc_ft_1536.jpg",
+      "beds": "1",
+      "baths": "2",
+      "sqft": "684"
     },
     {
       "id": "670-monaco-ct-n-delray-beach-fl-33446",
