@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:06:07.931Z",
+  "updatedAt": "2026-12-30T22:06:05.332Z",
   "count": 100,
   "sales": [
     {
@@ -14,6 +14,21 @@
       "has_agent": true,
       "role": "Buyer's Agent",
       "date": "December 29, 2026",
+      "year_built": null,
+      "is_both_sides_vre": false
+    },
+    {
+      "photo": "https://photos.zillowstatic.com/fp/46c85a91ff961c2ddb2ec7c2102e87ae-cc_ft_1536.jpg",
+      "price": "$2,150,000",
+      "address": "113 S Newport Avenue #1-4",
+      "city": "Tampa, FL 33606",
+      "beds": "12",
+      "baths_str": "16",
+      "sqft": "7,260",
+      "agent": "",
+      "has_agent": false,
+      "role": "Buyer's Agent",
+      "date": "December 28, 2026",
       "year_built": null,
       "is_both_sides_vre": false
     },
@@ -1481,21 +1496,6 @@
       "baths_str": "2",
       "sqft": "1,230",
       "agent": "Jennifer Calvoni",
-      "has_agent": true,
-      "role": "Buyer's Agent",
-      "date": "July 24, 2026",
-      "year_built": null,
-      "is_both_sides_vre": false
-    },
-    {
-      "photo": "https://photos.zillowstatic.com/fp/275aa770d37bcc7dbdfa5739c1dbc77a-cc_ft_1536.jpg",
-      "price": "$595,500",
-      "address": "283 Canterbury Drive W",
-      "city": "Palm Beach Gardens, FL 33418",
-      "beds": "3",
-      "baths_str": "2",
-      "sqft": "1,745",
-      "agent": "Jessica Babcock",
       "has_agent": true,
       "role": "Buyer's Agent",
       "date": "July 24, 2026",
