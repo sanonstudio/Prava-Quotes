@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T22:10:45.536Z",
-  "sourceUpdated": "December 22, 2026",
-  "count": 46,
+  "updatedAt": "2026-12-30T17:55:46.915Z",
+  "sourceUpdated": "December 30, 2026",
+  "count": 45,
   "listings": [
     {
       "id": "2919-royal-tuscan-lane-valrico-fl-33594",
@@ -647,21 +647,6 @@
       "beds": "4",
       "baths": "3",
       "sqft": "2,028"
-    },
-    {
-      "id": "1330-nw-11th-street-fort-lauderdale-fl-33311",
-      "address": "1330 NW 11th Street",
-      "city": "Fort Lauderdale, FL 33311",
-      "market": "South Florida",
-      "agent": "Vanessa Hernandez",
-      "price": 625000,
-      "priceDisplay": "$625,000",
-      "onMls": true,
-      "zillowUrl": "https://www.zillow.com/homes/1330-NW-11th-Street-Fort-Lauderdale-FL-33311_rb/",
-      "photo": "https://photos.zillowstatic.com/fp/e4558527d1249ffcd5cb09b05cdebf75-cc_ft_1536.jpg",
-      "beds": "4",
-      "baths": "3",
-      "sqft": "1822"
     },
     {
       "id": "5863-paradise-point-dr-palmetto-bay-fl-33157",
