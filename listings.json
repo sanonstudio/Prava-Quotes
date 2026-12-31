@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:40:47.585Z",
+  "updatedAt": "2026-12-31T22:10:45.703Z",
   "sourceUpdated": "December 31, 2026",
   "count": 44,
   "listings": [
@@ -643,10 +643,10 @@
       "priceDisplay": "$615,000",
       "onMls": true,
       "zillowUrl": "https://www.zillow.com/homes/27364-SW-132nd-Place-Miami-FL-33032_rb/",
-      "photo": "",
-      "beds": "",
-      "baths": "",
-      "sqft": ""
+      "photo": "https://photos.zillowstatic.com/fp/8138c7d164cfdbe1d88db46713f42df0-cc_ft_1536.jpg",
+      "beds": "4",
+      "baths": "2",
+      "sqft": "1799"
     },
     {
       "id": "950-hillcrest-dr-414-hollywood-fl-33021",
