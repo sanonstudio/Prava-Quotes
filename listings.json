@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T18:10:45.861Z",
-  "sourceUpdated": "December 30, 2026",
-  "count": 44,
+  "updatedAt": "2026-12-31T13:40:45.311Z",
+  "sourceUpdated": "December 31, 2026",
+  "count": 43,
   "listings": [
     {
       "id": "2919-royal-tuscan-lane-valrico-fl-33594",
@@ -632,21 +632,6 @@
       "beds": "4",
       "baths": "3",
       "sqft": "2,028"
-    },
-    {
-      "id": "5863-paradise-point-dr-palmetto-bay-fl-33157",
-      "address": "5863 Paradise Point Dr",
-      "city": "Palmetto Bay, FL 33157",
-      "market": "South Florida",
-      "agent": "Vanessa Hernandez",
-      "price": 1500000,
-      "priceDisplay": "$1,500,000",
-      "onMls": true,
-      "zillowUrl": "https://www.zillow.com/homes/5863-Paradise-Point-Dr-Palmetto-Bay-FL-33157_rb/",
-      "photo": "https://photos.zillowstatic.com/fp/dee36af3061c1712d16c3f9df05903a6-cc_ft_1536.jpg",
-      "beds": "",
-      "baths": "",
-      "sqft": ""
     },
     {
       "id": "950-hillcrest-dr-414-hollywood-fl-33021",
