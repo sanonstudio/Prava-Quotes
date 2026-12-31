@@ -1,7 +1,7 @@
 {
   "source": "Vreeland Real Estate company listings (OpChamp sync, from the listing tracker)",
-  "updatedAt": "2026-12-30T18:10:45.957Z",
-  "count": 44,
+  "updatedAt": "2026-12-31T13:40:45.421Z",
+  "count": 43,
   "listings": [
     {
       "id": "2919-royal-tuscan-lane-valrico-fl-33594",
@@ -379,15 +379,6 @@
       "state": "FL",
       "zip": "33764",
       "agent": "Rick Schulz",
-      "region": "South Florida"
-    },
-    {
-      "id": "5863-paradise-point-dr-palmetto-bay-fl-33157",
-      "address": "5863 Paradise Point Dr",
-      "city": "Palmetto Bay",
-      "state": "FL",
-      "zip": "33157",
-      "agent": "Vanessa Hernandez",
       "region": "South Florida"
     },
     {
